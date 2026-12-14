@@ -144,12 +144,6 @@
     "moc": "50 mg/ml",
     "postac": "Koncentrat do sporządzania roztworu do wstrzykiwań lub infuzji",
     "chplUrl": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39312/characteristic"
-   },
-   {
-    "nazwa": "Amiodaron Accord",
-    "moc": "30 mg/ml",
-    "postac": "Koncentrat do sporządzania roztworu do wstrzykiwań / do infuzji",
-    "chplUrl": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41817/characteristic"
    }
   ]
  },
@@ -998,13 +992,13 @@
   },
   "chplUrl": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4785/characteristic",
   "sekcje": {
-   "4.2": "4.2 Dawkowanie i sposób podawania\n\nDawkowanie\n\nDawka dobowa wynosi 40 do 240 mg i należy ją podawać w 1 do 3 dawkach podzielonych,\npodskórnie lub domięśniowo.\n\nW przypadku ostrego napadu kamicy żółciowej lub nerkowej stosuje się 40 do 80 mg drotaweryny\npowoli (ok. 30 sek.) dożylnie.\n\nW innych spastycznych bólach brzucha stosuje się 40 do 80 mg drotaweryny domięśniowo lub\npodskórnie. W razie konieczności dawkę produktu można powtórzyć maksymalnie do 3 razy na dobę.",
+   "4.2": "4.2 Dawkowanie i sposób podawania\n\nDawkowanie\n\nDawka dobowa wynosi 40 do 240 mg i należy ją podawać w 1 do 3 dawkach podzielonych,\npodskórnie lub domięśniowo.\n\nW przypadku ostrego napadu kamicy żółciowej lub nerkowej stosuje się 40 do 80 mg drotaweryny\npowoli (ok. 30 sek.) dożylnie.\n\nW innych spastycznych bólach brzucha stosuje się 40 do 80 mg drotaweryny domięśniowo lub\npodskórnie. W razie konieczności dawkę produktu można powtórzyć maksymalnie do 3 razy na dobę.\n\n\n\n\n General Business",
    "6.2": "6.2 Niezgodności farmaceutyczne\n\nNie dotyczy.",
    "6.3": "6.3 Okres ważności\n\n3 lata",
    "6.6": "6.6 Specjalne środki ostrożności dotyczące usuwania i przygotowania produktu leczniczego\ndo stosowania\n\nBez specjalnych wymagań.\n\nWszelkie niewykorzystane resztki produktu leczniczego lub jego odpady należy usunąć zgodnie z\nlokalnymi przepisami."
   },
-  "hash": "47ef72d7b94ba649",
-  "dataChpl": "06/2023",
+  "hash": "f79314f932f70da1",
+  "dataChpl": "03/2026",
   "zamienniki": []
  },
  "efedryna": {
@@ -3430,8 +3424,8 @@
    "6.3": "6.3 Okres ważności\n\nTrifas 10: 3 lata\nTrifas 20: 3 lata\n\nZ mikrobiologicznego punktu widzenia produkt należy zużyć natychmiast po otwarciu. Jeśli produkt nie\nzostanie zużyty natychmiast po otwarciu użytkownik jest odpowiedzialny za czas i warunki przechowywania\nproduktu przed użyciem.",
    "6.6": "6.6 Specjalne środki ostrożności dotyczące usuwania\n\nNależy podawać tylko przejrzysty roztwór.\nRoztwór do wstrzykiwań należy użyć natychmiast po pierwszym otwarciu. Pozostałości należy wyrzucić.\n\nWszelkie niewykorzystane resztki produktu leczniczego lub jego odpady należy usunąć zgodnie z lokalnymi\nprzepisami."
   },
-  "hash": "3ad2a3024b26d440",
-  "dataChpl": "05/2023",
+  "hash": "e4fb32e8aa15312b",
+  "dataChpl": "11/2026",
   "zamienniki": [
    {
     "nazwa": "Trifas 10",
